@@ -1,0 +1,23 @@
+.hello{
+    color: blue;
+    font-size: 24px;
+    border-style: double;
+    border-color: red;
+    border-width: 4px;
+    text-align: center;
+    border-radius: 8px;
+    border-top: dotted;
+    border-bottom: dashed;
+    
+}
+.doc{
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif   ;
+    font-size: 16px;
+    color: rgb(6, 12, 6);
+    line-height: 1.5;
+    text-align: justify;
+    font-style: italic;
+}
+*{
+     background: linear-gradient(to right, rgb(1, 61, 11), #2215dd);
+      }
